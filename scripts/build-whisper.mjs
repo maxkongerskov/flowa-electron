@@ -16,7 +16,7 @@ import path from 'node:path'
 import os from 'node:os'
 
 const TAG = 'v1.9.6' // keep in sync with src/shared/model.ts → whisperCppTag
-const COMMIT = '96ec4d9823e9d0211944172da35f9f29134af990' // v1.9.6
+const COMMIT = '9f255e3bcee6300e98c70815cb2b6ff95b30135a' // TAG + KV-cache use-after-free fix (#4218); move to the next release tag when one ships
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..')
 const src = path.join(root, 'vendor', 'whisper.cpp')
 const buildDir = path.join(src, 'build-flowa')
